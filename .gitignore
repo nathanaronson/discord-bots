@@ -1,0 +1,16 @@
+__pycache__/
+.ruff_cache/
+.venv
+.vscode/
+.DS_Store
+.env
+*.log
+logs/
+.coverage
+.pytest_cache/
+.mypy_cache/
+poetry.lock
+config.json
+tokens.json
+data/
+.claude/
